@@ -55,7 +55,7 @@ nextPage();
 
 },1000);
 
-/* gift explode */
+/* gift explosion */
 
 function explodeGift(){
 
@@ -88,7 +88,7 @@ setTimeout(nextPage,500);
 
 }
 
-/* typing */
+/* typing message */
 
 let text="Wishing you happiness, success and wonderful memories.";
 
@@ -127,9 +127,7 @@ g=(g+1)%imgs.length;
 
 },2000);
 
-/* reasons */
-
-/* reasons */
+/* 10 unique reasons */
 
 let reasons=[
 
@@ -200,7 +198,7 @@ ctx.fill();
 
 }
 
-/* hearts */
+/* floating hearts */
 
 function hearts(){
 

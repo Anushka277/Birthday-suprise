@@ -34,7 +34,7 @@ cursor:pointer;
 
 }
 
-/* stickers */
+/* floating stickers */
 
 .stickers{
 
@@ -152,8 +152,10 @@ text-shadow:0 0 20px white;
 
 .anime{
 
-width:200px;
+width:220px;
 margin:20px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
 
 }
 
