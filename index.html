@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Surprise</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="stickers">
+🌸 ⭐ 🧸 💖 🎀 🌼
+</div>
+
+<!-- PAGE 1 -->
+
+<section id="page1" class="page active">
+
+<h1>Something Special Is Loading...</h1>
+<div id="countdown">5</div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section id="page2" class="page">
+
+<h1>Happy Birthday 🎉</h1>
+<p>This little website was made just for you.</p>
+
+<button onclick="nextPage()">Start Surprise</button>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section id="page3" class="page">
+
+<h1>Open Your Gift 🎁</h1>
+
+<div class="gift" onclick="explodeGift()"></div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section id="page4" class="page">
+
+<h1>Make A Wish 🎂</h1>
+
+<div class="cake3d" onclick="blowCandle()">
+
+<div class="layer l1"></div>
+<div class="layer l2"></div>
+<div class="layer l3"></div>
+
+<div class="candle">
+<div id="flame"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section id="page5" class="page">
+
+<h1>A Small Message</h1>
+
+<p id="letter"></p>
+
+<button onclick="nextPage()">Next</button>
+
+</section>
+
+<!-- PAGE 6 -->
+
+<section id="page6" class="page">
+
+<h1>Memories 📸</h1>
+
+<div class="slider">
+
+<img src="images/photo1.jpg">
+<img src="images/photo2.jpg">
+<img src="images/photo3.jpg">
+
+</div>
+
+<button onclick="nextPage()">Next</button>
+
+</section>
+
+<!-- PAGE 7 -->
+
+<section id="page7" class="page">
+
+<h1>10 Reasons You Are Amazing 🌹</h1>
+
+<button onclick="generateReason()">Show Reason</button>
+
+<p id="reason"></p>
+
+<button onclick="nextPage()">Next</button>
+
+</section>
+
+<!-- pages 8-19 simple message pages -->
+
+<section id="page8" class="page"><h1>You Are Awesome</h1><p>Your presence makes life better.</p><button onclick="nextPage()">Next</button></section>
+<section id="page9" class="page"><h1>Keep Smiling 😊</h1><p>Keep that smile going!</p><button onclick="nextPage()">Next</button></section>
+<section id="page10" class="page"><h1>Your Day Today 🎂</h1><p>Hope you have a fantastic day!</p><button onclick="nextPage()">Next</button></section>
+<section id="page11" class="page"><h1>You Deserve Happiness</h1><p>You are truly deserving of all the happiness in the world.</p><button onclick="nextPage()">Next</button></section>
+<section id="page12" class="page"><h1>Stay Amazing</h1><p>Keep being the amazing person you are!</p><button onclick="nextPage()">Next</button></section>
+<section id="page13" class="page"><h1>Never Stop Dreaming</h1><p>Continue chasing your dreams with passion!</p><button onclick="nextPage()">Next</button></section>
+<section id="page14" class="page"><h1>Grateful For You</h1><p>I'm grateful to have you in my life.</p><button onclick="nextPage()">Next</button></section>
+<section id="page15" class="page"><h1>You Make Life Better</h1><p>Your impact on others is truly special.</p><button onclick="nextPage()">Next</button></section>
+<section id="page16" class="page"><h1>Keep Being Yourself</h1><p>Be true to yourself and embrace your uniqueness.</p><button onclick="nextPage()">Next</button></section>
+<section id="page17" class="page"><h1>Almost There 🎉</h1><p>You're so close to the final surprise!</p><button onclick="nextPage()">Next</button></section>
+<section id="page18" class="page"><h1>Ready For Final Surprise?</h1><p>Get ready for something special!</p><button onclick="nextPage()">Reveal</button></section>
+<section id="page19" class="page"><h1>One Last Click</h1><p>Click below to celebrate your birthday!</p><button onclick="nextPage()">Celebrate</button></section>
+
+<!-- FINAL PAGE -->
+
+<section id="page20" class="page finalPage">
+
+<canvas id="fireworks"></canvas>
+
+<div class="finalContent">
+
+<h1 class="bigTitle">🎉 HAPPY BIRTHDAY 🎉</h1>
+
+<p class="finalMessage">
+No matter where life goes, I hope this day reminds you how appreciated you are.
+You deserve happiness, laughter, and lots of hugs today and always. 🤗
+</p>
+
+<img src=c:\Users\anush\Downloads\hug.gif class="anime">
+<div class="balloons">
+🎈 🎈 🎈 🎈 🎈
+</div>
+
+<button onclick="restart()">Replay Surprise</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
